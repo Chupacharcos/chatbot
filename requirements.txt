@@ -1,7 +1,7 @@
 # Core
 python-dotenv==1.2.4
 numpy==2.5.5
-scipy==1.17.0
+scipy==1.18.1
 
 # PDF Processing
 pymupdf==1.27.1
@@ -15,7 +15,7 @@ scikit-learn==1.8.0
 
 # LLM
 groq==0.37.1
-instructor==1.17.0
+instructor==1.18.0
 openai==2.21.0
 
 # API
@@ -25,8 +25,8 @@ python-multipart==0.0.34
 
 # Utils
 pydantic==2.14.4
-packaging==26.3
-tqdm==4.67.3
+packaging==26.4
+tqdm==4.70.1
 
 # PDF Generation (para generar manuales desde scripts)
 fpdf2==2.9.0
