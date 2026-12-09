@@ -134,7 +134,7 @@ Este proceso:
 1. Extrae el texto del PDF
 2. Identifica secciones y capítulos
 3. Genera fragmentos de texto (chunks) con tamaño adaptativo según la longitud del documento
-4. Calcula embeddings con el modelo `intfloat/multilingual-e5-large`
+4. Calcula embeddings con el modelo `intfloat/multilingual-e5-base` (el mismo con el que se consulta)
 5. Construye el índice FAISS y lo guarda en `faiss_index/es/`
 
 > La primera ejecución descarga el modelo (~500 MB). Puede tardar 5-10 minutos.

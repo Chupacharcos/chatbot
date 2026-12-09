@@ -16,7 +16,7 @@ Sus empleados y clientes pierden tiempo buscando información en manuales de dec
 ```
 [Su documento PDF]  →  [Indexación semántica]  →  [Asistente disponible]
   Manual de usuario       FAISS + embeddings         en su web, en minutos
-  Normativa interna       multilingues (e5-large)
+  Normativa interna       multilingues (e5-base)
   Contrato / póliza       Cross-Encoder reranking
   Catálogo de producto
 ```

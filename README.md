@@ -44,9 +44,9 @@ Sistema de chatbot inteligente para consultar documentos empresariales basado en
 
 - **Python 3.11+**
 - **FAISS** — búsqueda vectorial semántica (índices en disco y en RAM por sesión)
-- **Sentence Transformers** (`intfloat/multilingual-e5-large`) — embeddings multiidioma
+- **Sentence Transformers** (`intfloat/multilingual-e5-base`, 768 dimensiones) — embeddings multiidioma; el índice se construye y se consulta con el mismo modelo (`tests/test_embeddings_coherentes.py`)
 - **Cross-Encoder** (`mmarco-mMiniLMv2-L12-H384`) — re-ranking de resultados
-- **Groq API · Llama 3.1 8B** — generación de respuestas (sin coste de infra)
+- **Groq API · GPT-OSS 20B** (`openai/gpt-oss-20b`) — generación de respuestas (sin coste de infra)
 - **FastAPI + Uvicorn** — API REST asíncrona v3.0
 - **SQLite** — base de datos SaaS embebida (clientes, planes, uso de tokens)
 

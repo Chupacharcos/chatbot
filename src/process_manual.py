@@ -10,7 +10,11 @@ import faiss
 
 # ─── Configuración ────────────────────────────────────────────────────────────
 
-EMBEDDINGS_MODEL = "intfloat/multilingual-e5-large"
+# El índice se construye con el MISMO modelo con el que rag_engine consulta: con
+# otro, los vectores no comparten espacio ni dimensión y FAISS falla. Hasta
+# 2026-12-09 aquí ponía e5-large (1024d) mientras el motor consultaba con
+# e5-base (768d), así que reconstruir el índice con setup.sh rompía el chatbot.
+from rag_engine import EMBEDDINGS_MODEL  # noqa: E402
 FAISS_BASE_PATH  = "./faiss_index"
 SUPPORTED_LANGS  = ["es", "en", "ca", "pt"]
 

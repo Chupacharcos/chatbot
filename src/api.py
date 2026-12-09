@@ -23,7 +23,6 @@ from process_manual import (
     extract_text_from_pdf,
     extract_sections,
     create_chunks,
-    EMBEDDINGS_MODEL,
 )
 from saas import (
     init_db,
