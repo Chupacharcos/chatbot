@@ -7,8 +7,8 @@ scipy==1.18.1
 pymupdf==1.27.1
 
 # Embeddings & Search
-sentence-transformers==5.2.3
-transformers==4.57.6
+sentence-transformers==6.3.0
+transformers==5.27.0
 torch==2.10.0
 faiss-cpu==1.16.0
 scikit-learn==1.8.0
@@ -19,7 +19,7 @@ instructor==1.18.0
 openai==2.21.0
 
 # API
-fastapi==0.129.0
+fastapi==0.166.0
 uvicorn==0.41.0
 python-multipart==0.0.34
 
