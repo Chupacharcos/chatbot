@@ -8,9 +8,9 @@ pymupdf==1.27.1
 
 # Embeddings & Search
 sentence-transformers==6.3.0
-transformers==5.27.0
+transformers==5.27.1
 torch==2.10.0
-faiss-cpu==1.16.0
+faiss-cpu==1.16.1
 scikit-learn==1.8.0
 
 # LLM
@@ -21,12 +21,12 @@ openai==2.21.0
 # API
 fastapi==0.166.0
 uvicorn==0.41.0
-python-multipart==0.0.34
+python-multipart==0.0.37
 
 # Utils
 pydantic==2.14.4
 packaging==26.4
-tqdm==4.70.1
+tqdm==4.70.2
 
 # PDF Generation (para generar manuales desde scripts)
 fpdf2==2.9.0
